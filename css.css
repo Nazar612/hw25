@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+}
+
+.box1 {
+    background-color: tomato;
+    position: relative;
+    left: 200px;
+}
+
+.box2 {
+    background-color: royalblue;
+    position: relative;
+    left: 300px;
+    bottom: 100px;
+    z-index: 2;
+}
+
+.box3 {
+    background-color: palegreen;
+    position: relative;
+    left: 400px;
+    bottom: 200px;
+}
